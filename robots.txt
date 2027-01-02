@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pzkgbwnybk-web.github.io/livros/sitemap.xml
